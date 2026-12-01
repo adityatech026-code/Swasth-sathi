@@ -1,0 +1,225 @@
+{
+  "users": [],
+  "healthRecords": [
+    {
+      "id": "sample-rec-101",
+      "isSample": true,
+      "timestamp": "2026-11-28T09:30:00+05:30",
+      "language": "hi",
+      "transcript": "Mujhe subah se halka headache ho raha hai aur thodi thakan lag rahi hai.",
+      "symptoms": ["Headache", "Fatigue"],
+      "severity": "Mild",
+      "duration": "Since morning (approx. 4 hours)",
+      "associatedSymptoms": ["Mild dehydration"],
+      "existingMedications": [],
+      "medicalHistory": [],
+      "icd10References": [
+        { "code": "R51.9", "label": "Headache, unspecified (ICD-10 Reference)" }
+      ],
+      "triageCategory": "GREEN",
+      "recommendation": "Rest in a quiet, dimly lit room, drink 2–3 glasses of water or ORS, and avoid prolonged screen exposure. Seek a doctor if headache worsens or lasts beyond 48 hours."
+    },
+    {
+      "id": "sample-rec-102",
+      "isSample": true,
+      "timestamp": "2026-11-26T18:15:00+05:30",
+      "language": "en",
+      "transcript": "I have had a mild sore throat and dry cough for two days with low fever.",
+      "symptoms": ["Sore throat", "Dry cough", "Fever"],
+      "severity": "Moderate",
+      "duration": "2 days",
+      "associatedSymptoms": ["Low-grade fever"],
+      "existingMedications": [],
+      "medicalHistory": [],
+      "icd10References": [
+        { "code": "J02.9", "label": "Acute pharyngitis, unspecified (ICD-10 Reference)" },
+        { "code": "R05.9", "label": "Cough, unspecified (ICD-10 Reference)" }
+      ],
+      "triageCategory": "AMBER",
+      "recommendation": "Because fever and cough have persisted for 2 days, a consultation with a General Physician is recommended to rule out viral or bacterial upper respiratory infection."
+    },
+    {
+      "id": "sample-rec-103",
+      "isSample": true,
+      "timestamp": "2026-11-24T21:00:00+05:30",
+      "language": "mr",
+      "transcript": "Kal ratri pasun potat dukhat aahe ani thoda acidity sarkha vatat aahe.",
+      "symptoms": ["Abdominal discomfort", "Acidity / Heartburn"],
+      "severity": "Mild",
+      "duration": "1 day",
+      "associatedSymptoms": ["Bloating"],
+      "existingMedications": [],
+      "medicalHistory": [],
+      "icd10References": [
+        { "code": "K21.9", "label": "Gastro-esophageal reflux disease without esophagitis (ICD-10 Reference)" }
+      ],
+      "triageCategory": "GREEN",
+      "recommendation": "Eat light, non-spicy meals (such as khichdi or curd rice), avoid lying down immediately after eating, and stay hydrated. Consult a clinician if pain intensifies or persists."
+    },
+    {
+      "id": "sample-rec-104",
+      "isSample": true,
+      "timestamp": "2026-11-22T11:20:00+05:30",
+      "language": "ta",
+      "transcript": "Enakku rendu naala thalai vali irukku, computer paarkkum podhu adhigamaagudhu.",
+      "symptoms": ["Headache", "Eye strain"],
+      "severity": "Mild",
+      "duration": "2 days",
+      "associatedSymptoms": ["Screen fatigue"],
+      "existingMedications": [],
+      "medicalHistory": [],
+      "icd10References": [
+        { "code": "R51.9", "label": "Headache, unspecified (ICD-10 Reference)" }
+      ],
+      "triageCategory": "GREEN",
+      "recommendation": "Follow the 20-20-20 rule for screens, hydrate well, and rest your eyes. Consider an eye checkup if recurring."
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc-sample-1",
+      "isSample": true,
+      "name": "Dr. Ananya Deshmukh (Sample Listing)",
+      "specialty": "General Physician & Internal Medicine",
+      "clinic": "Swasthya Care Clinic, Indiranagar",
+      "city": "Bengaluru",
+      "distanceKm": 1.8,
+      "rating": 4.8,
+      "reviewCount": 142,
+      "availability": "Available Today • 4:00 PM – 8:00 PM",
+      "consultationFeeInr": 500,
+      "languages": ["English", "Hindi", "Marathi", "Kannada"],
+      "phone": "+91 80 4100 0101 (Demo)",
+      "insuranceVerified": true,
+      "insuranceNote": "Verified sample partner: Star Health, HDFC Ergo",
+      "sourceAdapter": "Practo Adapter (Demo)"
+    },
+    {
+      "id": "doc-sample-2",
+      "isSample": true,
+      "name": "Dr. Rajeshwar Iyer (Sample Listing)",
+      "specialty": "ENT Specialist",
+      "clinic": "Metro ENT & Allergy Centre, Koramangala",
+      "city": "Bengaluru",
+      "distanceKm": 3.2,
+      "rating": 4.7,
+      "reviewCount": 98,
+      "availability": "Tomorrow • 10:30 AM – 1:30 PM",
+      "consultationFeeInr": 700,
+      "languages": ["English", "Tamil", "Hindi"],
+      "phone": "+91 80 4100 0202 (Demo)",
+      "insuranceVerified": false,
+      "insuranceNote": "Insurance compatibility not verified in demo mode",
+      "sourceAdapter": "Practo Adapter (Demo)"
+    },
+    {
+      "id": "doc-sample-3",
+      "isSample": true,
+      "name": "Dr. Farhan Siddiqui (Sample Listing)",
+      "specialty": "Gastroenterologist",
+      "clinic": "Arogya Multispeciality Hospital, Bandra West",
+      "city": "Mumbai",
+      "distanceKm": 2.4,
+      "rating": 4.9,
+      "reviewCount": 210,
+      "availability": "Available Today • 6:00 PM – 8:30 PM",
+      "consultationFeeInr": 900,
+      "languages": ["English", "Hindi", "Marathi"],
+      "phone": "+91 22 2600 0303 (Demo)",
+      "insuranceVerified": true,
+      "insuranceNote": "Verified sample partner: ICICI Lombard, Niva Bupa",
+      "sourceAdapter": "Google Maps + Clinic Adapter (Demo)"
+    },
+    {
+      "id": "doc-sample-4",
+      "isSample": true,
+      "name": "Dr. Meenakshi Banerjee (Sample Listing)",
+      "specialty": "Pulmonologist & Respiratory Care",
+      "clinic": "Prana Chest Clinic, Salt Lake",
+      "city": "Kolkata",
+      "distanceKm": 4.1,
+      "rating": 4.6,
+      "reviewCount": 76,
+      "availability": "Available Today • 5:00 PM – 7:30 PM",
+      "consultationFeeInr": 800,
+      "languages": ["Bengali", "English", "Hindi"],
+      "phone": "+91 33 4000 0404 (Demo)",
+      "insuranceVerified": false,
+      "insuranceNote": "Insurance compatibility not verified in demo mode",
+      "sourceAdapter": "Practo Adapter (Demo)"
+    }
+  ],
+  "labs": [
+    {
+      "id": "lab-sample-1",
+      "isSample": true,
+      "name": "Niramaya Diagnostics (Sample Centre)",
+      "type": "NABL-style Demo Diagnostic Lab",
+      "city": "Bengaluru",
+      "distanceKm": 1.2,
+      "rating": 4.7,
+      "homeCollection": true,
+      "timings": "6:30 AM – 8:30 PM",
+      "popularPackages": ["CBC + ESR", "Thyroid Profile", "HbA1c & Fasting Glucose"],
+      "phone": "+91 80 4900 1100 (Demo)",
+      "insuranceVerified": false,
+      "sourceAdapter": "Tata 1mg / Lab Adapter (Demo)"
+    },
+    {
+      "id": "lab-sample-2",
+      "isSample": true,
+      "name": "Janata Health Pathology & Imaging (Sample)",
+      "type": "Hospital Diagnostic Wing",
+      "city": "Mumbai",
+      "distanceKm": 2.9,
+      "rating": 4.5,
+      "homeCollection": true,
+      "timings": "7:00 AM – 9:00 PM",
+      "popularPackages": ["Fever Panel (Malaria/Dengue/Typhoid)", "Lipid Profile", "Vitamin D & B12"],
+      "phone": "+91 22 4900 2200 (Demo)",
+      "insuranceVerified": true,
+      "sourceAdapter": "Lab Booking Adapter (Demo)"
+    },
+    {
+      "id": "lab-sample-3",
+      "isSample": true,
+      "name": "Svastha Diagnostic Hub (Sample)",
+      "type": "Diagnostic Centre",
+      "city": "Delhi NCR",
+      "distanceKm": 2.1,
+      "rating": 4.8,
+      "homeCollection": true,
+      "timings": "6:00 AM – 8:00 PM",
+      "popularPackages": ["Complete Health Checkup", "Liver & Kidney Function", "CRP"],
+      "phone": "+91 11 4900 3300 (Demo)",
+      "insuranceVerified": false,
+      "sourceAdapter": "Tata 1mg Adapter (Demo)"
+    }
+  ],
+  "reminders": [
+    {
+      "id": "rem-sample-1",
+      "isSample": true,
+      "title": "Drink 250 ml warm water",
+      "time": "08:00 AM",
+      "category": "Hydration",
+      "enabled": true
+    },
+    {
+      "id": "rem-sample-2",
+      "isSample": true,
+      "title": "20-minute evening walk after dinner",
+      "time": "08:30 PM",
+      "category": "Activity",
+      "enabled": true
+    },
+    {
+      "id": "rem-sample-3",
+      "isSample": true,
+      "title": "Screen-free wind down before sleep",
+      "time": "10:15 PM",
+      "category": "Sleep",
+      "enabled": false
+    }
+  ]
+}
