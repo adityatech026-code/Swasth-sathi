@@ -1,0 +1,16 @@
+{
+  "name": "Swasth Saathi Voice",
+  "short_name": "Swasth Saathi",
+  "description": "Your Health, Your Voice, Your Companion. Multilingual voice-first health companion.",
+  "start_url": "/voice",
+  "display": "standalone",
+  "background_color": "#FAF9F6",
+  "theme_color": "#064E3B",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
